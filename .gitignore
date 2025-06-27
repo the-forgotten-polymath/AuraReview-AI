@@ -1,0 +1,104 @@
+# dependencies (bun install)
+node_modules
+
+# output
+out
+dist
+*.tgz
+
+# local scratch/reference repos (not part of shipped artifact)
+tmp/
+
+# local dev data (stale SQLite DBs, etc.)
+data/
+
+# legacy planning directory (superseded by .gsd/)
+.planning/
+
+# secrets / keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# code coverage
+coverage
+*.lcov
+
+# logs
+logs
+_.log
+report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
+
+# dotenv environment variable files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# caches
+.eslintcache
+.cache
+*.tsbuildinfo
+
+# IntelliJ based IDEs
+.idea
+
+# Finder (MacOS) folder config
+.DS_Store
+
+# ── GSD baseline (auto-generated) ──
+.gsd/activity/
+.gsd/runtime/
+.gsd/worktrees/
+.gsd/exec/
+.gsd/auto.lock
+.gsd/metrics.json
+.gsd/STATE.md
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+target/
+vendor/
+*.log
+coverage/
+.cache/
+
+# ── GSD baseline (auto-generated) ──
+.gsd/completed-units.json
+
+# local git worktrees
+.worktrees/
+
+# ── GSD baseline (auto-generated) ──
+.gsd/gsd.db
+.gsd/DISCUSSION-MANIFEST.json
+.gsd/milestones/**/*-CONTINUE.md
+.gsd/milestones/**/continue.md
+
+# ── GSD baseline (auto-generated) ──
+.gsd/forensics/
+
+# ── GSD baseline (auto-generated) ──
+.gsd-id
+
+# ── GSD baseline (auto-generated) ──
+.bg-shell/
+
+# ── GSD baseline (auto-generated) ──
+.mcp.json
